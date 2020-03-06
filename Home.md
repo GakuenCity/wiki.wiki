@@ -18,4 +18,4 @@ POA網絡是一個具有獨立的驗證者達成的權威證明共識的基於�
 共識 DApp:
 
 - 投票 DApp: [https://vote.xyd4.com/](https://vote.xyd4.com/)
-- 共識 DApp: [https://ceremony.pzhacm.org/](https://ceremony.pzhacm.org/)
+- 共識 DApp: [https://ceremony.xyd4.com/](https://ceremony.xyd4.com/)
